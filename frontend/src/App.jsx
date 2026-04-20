@@ -19,7 +19,7 @@ function App() {
   const [team, setTeam] = useState([]);
   const [prediction, setPrediction] = useState([]);
 
-  const API = "http://127.0.0.1:5000";
+  const API = "https://project1-buildyourdreamfifateam.onrender.com";
 
   const fetchPlayers = async () => {
     const res = await fetch(`${API}/players`);
